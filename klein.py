@@ -76,7 +76,7 @@ def main(datei):
         refs = []
         for i, r in enumerate(a.get("ein", [])):
             im = Image.open(r).convert("RGB"); w0, h0 = im.size; k = a.get("refmass", 1.0)
-            im = im.resize((int(b * k) // 16 * 16, int(h * k) // 16 * 16), Image.LANCZOS) if i == 0 else im.resize((w0 // 16 * 16, h0 // 16 * 16), Image.LANCZOS)
+            im = im.resize(tuple(int(v) // 16 * 16 for v in a["refgr"]), Image.LANCZOS) if a.get("refgr") else im.resize((int(b * k) // 16 * 16, int(h * k) // 16 * 16), Image.LANCZOS) if i == 0 else im.resize((w0 // 16 * 16, h0 // 16 * 16), Image.LANCZOS)
             z = vae.ein(im); refs.append((folge(z), ids(*z.shape[2:], t=10 + 10 * i)))
         st = a.get("staerke", 1.0); z0 = None
         if a.get("start"): z0 = vae.ein(Image.open(a["start"]).convert("RGB").resize((b, h), Image.LANCZOS))
