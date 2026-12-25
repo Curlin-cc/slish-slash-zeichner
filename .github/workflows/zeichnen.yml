@@ -1,0 +1,45 @@
+name: zeichnen
+run-name: "zeichnen ${{ inputs.auftraege }}"
+on:
+  workflow_dispatch:
+    inputs:
+      auftraege:
+        description: 'JSON-Liste der Aufträge, je Auftrag eine Maschine'
+        default: '["probe"]'
+        required: true
+permissions:
+  contents: read
+jobs:
+  bild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        auftrag: ${{ fromJSON(inputs.auftraege) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: ~/klein4b-int4
+          key: klein4b-int4-v1
+      - name: Reservespeicher
+        run: |
+          sudo fallocate -l 3G /reserve && sudo chmod 600 /reserve && sudo mkswap /reserve && sudo swapon /reserve
+          free -m; df -h /
+      - name: Zeichnen
+        env:
+          AUFTRAG: ${{ matrix.auftrag }}
+        run: bash start.sh "auftraege/$AUFTRAG.json"
+      - name: Messwerte
+        if: always()
+        run: cat messung.txt || true; free -m; df -h /
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: bild-${{ matrix.auftrag }}
+          path: |
+            bilder/*.png
+            messung.txt
+          retention-days: 3
