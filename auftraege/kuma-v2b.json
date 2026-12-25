@@ -1,0 +1,18 @@
+[
+ {
+  "aus": "bilder/kuma-v2b.png",
+  "ein": [
+   "vorlagen/kuma-v2b-0.png"
+  ],
+  "text": "The same black and white Japanese manga ink drawing of the same huge bandit chief: same grim face, same black beard, same bare round belly, same ochre rope belt, same fur cape, same tree trunk club, same pose. Only his headdress changes. On his head now lies the real skinned head of a slain wild black bear, an old hunting trophy, heavy and frightening. The broad flat bear skull rests on top of his head like a helmet and its thick blunt muzzle juts forward to the left over his brow. The muzzle has a big black nose with two open nostrils, wrinkled lips drawn back, and the upper jaw with two long curved white fangs and a row of small sharp white teeth hanging directly above his forehead. The bear has a low heavy brow and a narrow dead eye slit in a deep black socket. Two small ragged ears with torn fringed edges lie flat and far back on the skull, half lost in the shaggy fur. Coarse matted black fur everywhere, long uneven tufts sticking out along the whole outline, many fine white hair strokes following the direction of growth over the muzzle, brow and neck. Ragged torn strips of hide hang down beside his cheeks, and the back of the bear head runs in wild torn tufts straight into the fur cape on his shoulders. Very fine sharp nervous pen lines that taper at both ends, pure black and pure white, plain flat light grey background, seen from the side facing left.",
+  "samen": [
+   23
+  ],
+  "b": 896,
+  "h": 896,
+  "schritte": 6,
+  "start": "vorlagen/kuma-v2b-start.png",
+  "staerke": 1.0,
+  "maske": "vorlagen/kuma-v2b-maske.png"
+ }
+]
