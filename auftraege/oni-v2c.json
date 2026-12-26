@@ -1,0 +1,19 @@
+[
+ {
+  "aus": "bilder/oni-v2c.png",
+  "ein": [
+   "vorlagen/oni-v2c-0.png"
+  ],
+  "text": "Draw a completely new character in exactly the same black and white Japanese manga ink style as the reference picture: same very fine nervous pen lines that taper at both ends, same wrinkled skin with many thin contour lines, tendons and veins, same long natural cloth folds, same realistic hands with five fingers. New face, new hair, new clothes, new weapon, new body. One single full figure on a plain flat light grey background, pure black and pure white, no colour except the deep red skin of his face. Seen from the side facing left, wide deep fighting stance, whole body, feet and weapon completely inside the picture. A towering ancient oni demon, broad and heavy, back hunched, head thrust forward, bare gaunt chest with visible ribs and long scars, long powerful sinewy arms. Grim dark red face, fangs, narrow white eyes, two long curved white horns. A gigantic wild solid black mane streams far to the right in long pointed locks. White tiger-fur loincloth with bold black stripes over wide solid black trousers with long thin white fold lines and shredded hems, black and white straw sandals. Both big fists close tightly around the handle of a huge octagonal iron war club: narrow handle wrapped in crossed cord, growing steadily wider to a massive heavy eight-sided black iron head with thin white edge lines and straight rows of short thick pointed studs. The club runs perfectly straight and diagonal in front of his body, massive head high at the upper left, one single round pommel low behind his rear hip.",
+  "samen": [
+   37
+  ],
+  "b": 896,
+  "h": 896,
+  "schritte": 4,
+  "refgr": [
+   512,
+   512
+  ]
+ }
+]

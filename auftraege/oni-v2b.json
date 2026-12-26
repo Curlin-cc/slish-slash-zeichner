@@ -1,0 +1,16 @@
+[
+ {
+  "aus": "bilder/oni-v2b.png",
+  "ein": [
+   "vorlagen/oni-v2b-0.png",
+   "vorlagen/oni-v2b-1.png"
+  ],
+  "text": "Redraw the first picture as one finished Japanese manga ink drawing. Keep the same demon, the same pose, the same outline, the same huge iron club, the same black mane, the same tiger-fur loincloth, the same wide black trousers with thin white fold lines, the same plain light grey background. Only his skin changes: draw his bare chest, arms, neck and hands exactly like the skin of the old man in the second picture, with many very fine nervous pen lines, wrinkles, stringy tendons, veins, bony knuckles, visible ribs and breastbone, delicate hatching in the hollows. He is an ancient savage oni, broad, gaunt and sinewy, with three long old scars across chest and shoulder. Grim dark red face with fangs and narrow white eyes, two white horns. The weapon is a huge octagonal iron war club: narrow handle wrapped in crossed cord, growing steadily wider to a massive heavy eight-sided black iron head with thin white edge lines and straight rows of short thick pointed studs. It runs perfectly straight through both fists and ends in one single round pommel behind his hip. Both big fists close tightly around the wrapped handle, five clear fingers each. Straw sandals in black and white. Pure black, pure white, red only on the face.",
+  "samen": [
+   23
+  ],
+  "b": 896,
+  "h": 896,
+  "schritte": 4
+ }
+]
