@@ -1,0 +1,16 @@
+[
+ {
+  "aus": "bilder/bauer-k20.png",
+  "ein": [
+   "vorlagen/bauer-k20-0.png",
+   "vorlagen/bauer-k20-1.png"
+  ],
+  "text": "Redraw the figure of image 1 as a manga ink drawing. Keep exactly the same pose, the same outline, the same size and place, the same position of every arm, hand, leg and foot as in image 1. Image 2 only shows small details of his costume: draw his hat, face, sash, trouser hem, leg wraps and sandals with these details and this ink line. A lean, serious Japanese farmer warrior seen from the side, facing right: wide flat black straw hat pulled low so its brim hides the eyes, only nose, mouth and jaw are visible below it, a few thin white straw lines on the hat, shaggy black straw rain cape made of hundreds of long thin pointed straw strands, dark blue sash, white wide trousers with fine long folds and a torn ragged hem, cloth-wrapped shins, black and white straw sandals with a broad woven strap, bare sinewy arms with fine tendon lines. He pulls the pole back after the thrust, mouth closed. His near arm is seen from the middle of the upper arm: bent bony elbow behind his back, forearm going down to the rear fist at the hip. Of his far arm only the forearm and the front fist are seen in front of the black straw, its elbow points down. Never draw two arms from the same shoulder. Finished Japanese manga ink drawing by a master draftsman, very fine sharp pen lines that taper at both ends, pure white skin and cloth without grey shading, deep black ink areas. Exactly two arms and two hands, slender fingers wrapped around the pole. The pole stays one straight plain flat neon green stick. Plain empty light grey background, no ground, no shadow lines under the feet.",
+  "samen": [
+   7
+  ],
+  "b": 896,
+  "h": 896,
+  "schritte": 4
+ }
+]
