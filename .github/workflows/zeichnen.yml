@@ -35,11 +35,45 @@ jobs:
       - name: Messwerte
         if: always()
         run: cat messung.txt || true; free -m; df -h /
-      - uses: actions/upload-artifact@v7
+      - name: Hochladen
+        id: hoch1
         if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
         with:
           name: bild-${{ matrix.auftrag }}
           path: |
             bilder/*.png
             messung.txt
           retention-days: 3
+          overwrite: true
+      - name: Kurz warten
+        if: always() && steps.hoch1.outcome == 'failure'
+        run: sleep 45
+      - name: Hochladen, Versuch 2
+        id: hoch2
+        if: always() && steps.hoch1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: bild-${{ matrix.auftrag }}
+          path: |
+            bilder/*.png
+            messung.txt
+          retention-days: 3
+          overwrite: true
+      - name: Laenger warten
+        if: always() && steps.hoch2.outcome == 'failure'
+        run: sleep 120
+      - name: Hochladen, Versuch 3
+        id: hoch3
+        if: always() && steps.hoch2.outcome == 'failure'
+        continue-on-error: false
+        uses: actions/upload-artifact@v7
+        with:
+          name: bild-${{ matrix.auftrag }}
+          path: |
+            bilder/*.png
+            messung.txt
+          retention-days: 3
+          overwrite: true
