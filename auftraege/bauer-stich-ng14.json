@@ -1,0 +1,16 @@
+[
+ {
+  "aus": "bilder/bauer-stich-ng14.png",
+  "ein": [
+   "vorlagen/bauer-stich-ng14-0.png",
+   "vorlagen/bauer-stich-ng14-1.png"
+  ],
+  "text": "Redraw image 1 completely as the same manga ink drawing: same man, same pose, same black straw hat, same face, same black straw cape, same arms, hands and fingers, same white trousers, leg wraps and sandals, same size and place, same fine ink lines. Only one thing changes: the two loose ends of his dark blue sash are now drawn as old worn cloth, two or three thin black fold lines run along each blue ribbon, and each ribbon ends in torn frayed threads, like the blue ribbons in image 2, at the same place and with the same length as in image 1. Nothing else is blue. The pole stays one straight plain flat neon green stick. Plain empty light grey background, no ground, no shadow under the feet. Pure white skin and cloth without grey shading, deep black ink areas.",
+  "samen": [
+   7
+  ],
+  "b": 896,
+  "h": 896,
+  "schritte": 4
+ }
+]
